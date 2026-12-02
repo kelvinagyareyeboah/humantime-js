@@ -1,5 +1,4 @@
-work-suference) •
-[🚀 Perforce](#-performance) •
+rformance) •
 [🤝 Contributing](#-contributing)
 
 <br />
