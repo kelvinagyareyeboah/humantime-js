@@ -1,5 +1,4 @@
-rt) •
-[⏳ Time Travel](#-time-travel-debugging) •
+rt) •e-travel-debugging) •
 [📦 Frameworks](#-framework-support) •
 [📖 API](#-api-reference) •
 [🚀 Performance](#-performance) •
