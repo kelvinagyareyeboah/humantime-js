@@ -1,5 +1,5 @@
 ostic form library with fine-grained signals and built-in time travel debu
-[![npm version](https://img.shields.io/npm/v/@kayforms/core?style=for-the-badge&color=FF6B6B&labelColor=1a1a2e&logo=npm&logoColor=white)](https://www.npmjs.com/package/@kayforms/core)
+[![npm version](httg.shields.io/npm/v/@kayforms/core?style=for-the-badge&color=FF6B6B&labelColor=1a1a2e&logo=npm&logoColor=white)](https://www.npmjs.com/package/@kayforms/core)
 [![Bundle size](https://img.shields.io/bundlephobia/minzip/@kayforms/core?style=for-the-badge&color=4ECDC4&labelColor=1a1a2e)](https://bundlephobia.com/package/@kayforms/core)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&labelColor=1a1a2e&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![License](https://img.shields.io/npm/l/@kayforms/core?style=for-the-badge&color=45B7D1&labelColor=1a1a2e)](./LICENSE)
