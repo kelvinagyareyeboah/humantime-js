@@ -1,5 +1,4 @@
-
-[🤝 Contributing](#-contributing)
+ributing](#-contributing)
 
 <br />
 
