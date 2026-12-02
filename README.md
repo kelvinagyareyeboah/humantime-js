@@ -1,6 +1,5 @@
 
-
-[✨ Quick Start](#-quick-start) •
+tart](#-quick-start) •
 [⏳ Time Travel](#-time-travel-debugging) •
 [📦 Frameworks](#-framework-support) •
 [📖 API](#-api-reference) •
