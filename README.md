@@ -1,7 +1,5 @@
 
-r />
-
-<img src="kayforms.jpg" alt="KayForms" width="85%" />
+"kayforms.jpg" alt="KayForms" width="85%" />
 
 </div>
 
