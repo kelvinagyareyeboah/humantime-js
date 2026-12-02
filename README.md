@@ -1,5 +1,5 @@
 .shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&labelColor=1a1a2e&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![License](https:/://img.shields.io/github/stars/kelvinagyareyeboah/kayforms?style=for-the-badge&color=FFD93D&labelColor=1a1a2e)](https://github.com/kelvinagyareyeboah/kayforms/stargazers)
+[![L:/://img.shields.io/github/stars/kelvinagyareyeboah/kayforms?style=for-the-badge&color=FFD93D&labelColor=1a1a2e)](https://github.com/kelvinagyareyeboah/kayforms/stargazers)
 
 <br />
 
