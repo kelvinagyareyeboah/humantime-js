@@ -1,5 +1,4 @@
-gyareyeboah/kayforms?style=for-the-badge&color=FFD93D&labelColor=1a1a2e)](https://github.com/kelvinagyareyeboah/kayforms/stargazers)
-
+gyareyeboah
 <br />
 
 [✨ Quick Start](#-quick-start) •
