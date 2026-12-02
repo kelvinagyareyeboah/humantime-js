@@ -1,5 +1,3 @@
-█╔╝██║  █
-##. Tiny. Fast. **Travels through time.**
 
 A framework-agnostic form library with fine-grained signals and built-in time travel debugging.
 
