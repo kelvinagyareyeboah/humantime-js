@@ -1,4 +1,4 @@
-ributing](#-contributing)
+contributing)
 
 <br />
 
