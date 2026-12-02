@@ -1,4 +1,4 @@
-rformance) •
+
 [🤝 Contributing](#-contributing)
 
 <br />
