@@ -1,5 +1,4 @@
-
-| 🏎️ 1,000+ fields at 60fps | ✅ | ❌ | ❌ |
+elds at 60fps | ✅ | ❌ | ❌ |
 
 > [!NOTE]
 > Competitor sizes change between releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
