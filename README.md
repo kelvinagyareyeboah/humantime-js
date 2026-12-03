@@ -1,4 +1,4 @@
--form signals** | Share reactive state between separate forms |
+s** | Share reactive state between separate forms |
 | 🪶 **Tiny** | Small core, with everything else optional |
 
 ## 🆚 How it compares
