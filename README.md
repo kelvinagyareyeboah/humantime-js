@@ -1,6 +1,4 @@
 *
- Rewind them. Literally.
-```
 
 | | |
 |---|---|
