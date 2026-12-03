@@ -1,4 +1,4 @@
-active state between separate forms |
+e between separate forms |
 | 🪶 **Tiny** | Small core, with everything else optional |
 
 ## 🆚 How it compares
