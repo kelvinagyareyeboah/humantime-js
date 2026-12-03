@@ -1,5 +1,4 @@
-
-"kayforms.jpg" alt="KayForm
+jpg" alt="KayForm
 </div>
 
 ---
