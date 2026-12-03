@@ -1,7 +1,5 @@
 *
-
-```text
-Your form bugs? Rewind them. Literally.
+ Rewind them. Literally.
 ```
 
 | | |
