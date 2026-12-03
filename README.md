@@ -1,4 +1,4 @@
-, fast, framework-free, and debuggable.**
+free, and debuggable.**
 
 ```text
 Your form bugs? Rewind them. Literally.
