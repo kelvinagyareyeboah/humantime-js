@@ -1,4 +1,4 @@
-ed re-renders | ✅ | ⚠️ Uncontrolled inputs only | ❌ |
+ | ✅ | ⚠️ Uncontrolled inputs only | ❌ |
 | 🔗 Cross-form signals | ✅ | ❌ | ❌ |
 | 📦 Bundle size (min+gzip) | **< 3 KB** | ~9 KB | ~12 KB |
 | 🏎️ 1,000+ fields at 60fps | ✅ | ❌ | ❌ |
