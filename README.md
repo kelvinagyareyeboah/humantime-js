@@ -1,7 +1,4 @@
 
-
----
-
 ## 🤔 Why KayForms?
 
 Every form library asks you to pick a trade-off: fast but inflexible, flexible but slow, React-only, or too big.
