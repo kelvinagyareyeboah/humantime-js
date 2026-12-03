@@ -1,4 +1,4 @@
-| Small core, with everything else optional |
+ith everything else optional |
 
 ## 🆚 How it compares
 
