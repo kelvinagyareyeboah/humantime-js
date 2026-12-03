@@ -1,5 +1,4 @@
-
-| 🌍 **Framic** | React, Vue, Solid, Svelte, Angular, or plain JS, all on one core |
+ React, Vue, Solid, Svelte, Angular, or plain JS, all on one core |
 | ⚡ **Fine-grained updates** | Only the field that changed re-renders, not the parent or siblings |
 | 🔗 **Cross-form signals** | Share reactive state between separate forms |
 | 🪶 **Tiny** | Small core, with everything else optional |
