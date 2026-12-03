@@ -1,4 +1,4 @@
-rs, not the parent or siblings |
+rent or siblings |
 | 🔗 **Cross-form signals** | Share reactive state between separate forms |
 | 🪶 **Tiny** | Small core, with everything else optional |
 
