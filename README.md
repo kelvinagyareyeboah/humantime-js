@@ -1,4 +1,4 @@
-d that changed re-renders, not the parent or siblings |
+hanged re-renders, not the parent or siblings |
 | 🔗 **Cross-form signals** | Share reactive state between separate forms |
 | 🪶 **Tiny** | Small core, with everything else optional |
 
