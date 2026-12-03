@@ -1,5 +1,4 @@
-
-KayForms aims for all four: **small, fast, framework-free, and debuggable.**
+s aims for all four: **small, fast, framework-free, and debuggable.**
 
 ```text
 Your form bugs? Rewind them. Literally.
