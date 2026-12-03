@@ -1,4 +1,4 @@
-e between separate forms |
+eparate forms |
 | 🪶 **Tiny** | Small core, with everything else optional |
 
 ## 🆚 How it compares
