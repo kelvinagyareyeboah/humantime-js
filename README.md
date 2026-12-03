@@ -1,6 +1,4 @@
-
-
-Every form library asks you to pick a trade-off: fast but inflexible, flexible but slow, React-only, or too big.
+ library asks you to pick a trade-off: fast but inflexible, flexible but slow, React-only, or too big.
 
 KayForms aims for all four: **small, fast, framework-free, and debuggable.**
 
