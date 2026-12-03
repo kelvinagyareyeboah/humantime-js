@@ -1,4 +1,4 @@
- optional |
+
 
 ## 🆚 How it compares
 
