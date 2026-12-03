@@ -1,4 +1,4 @@
-s aims for all four: **small, fast, framework-free, and debuggable.**
+or all four: **small, fast, framework-free, and debuggable.**
 
 ```text
 Your form bugs? Rewind them. Literally.
