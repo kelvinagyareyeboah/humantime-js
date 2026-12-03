@@ -1,5 +1,4 @@
-
-| 🌍 Framework agnostic | ✅ | ❌ React only | ❌ React only |
+ork agnostic | ✅ | ❌ React only | ❌ React only |
 | ⚡ Fine-grained re-renders | ✅ | ⚠️ Uncontrolled inputs only | ❌ |
 | 🔗 Cross-form signals | ✅ | ❌ | ❌ |
 | 📦 Bundle size (min+gzip) | **< 3 KB** | ~9 KB | ~12 KB |
