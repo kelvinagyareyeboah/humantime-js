@@ -1,4 +1,4 @@
-or all four: **small, fast, framework-free, and debuggable.**
+, fast, framework-free, and debuggable.**
 
 ```text
 Your form bugs? Rewind them. Literally.
