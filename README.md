@@ -1,5 +1,4 @@
-|
-| 🪶 **Tiny** | Small core, with everything else optional |
+| Small core, with everything else optional |
 
 ## 🆚 How it compares
 
