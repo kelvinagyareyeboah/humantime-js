@@ -1,4 +1,4 @@
-ith everything else optional |
+ optional |
 
 ## 🆚 How it compares
 
