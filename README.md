@@ -1,6 +1,5 @@
 
-"kayforms.jpg" alt="KayForms" width="85%" />
-
+"kayforms.jpg" alt="KayForm
 </div>
 
 ---
