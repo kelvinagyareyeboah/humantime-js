@@ -1,4 +1,4 @@
- | ✅ | ❌ | ❌ |
+
 | 🌍 Framework agnostic | ✅ | ❌ React only | ❌ React only |
 | ⚡ Fine-grained re-renders | ✅ | ⚠️ Uncontrolled inputs only | ❌ |
 | 🔗 Cross-form signals | ✅ | ❌ | ❌ |
