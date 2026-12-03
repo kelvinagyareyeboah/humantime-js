@@ -1,4 +1,4 @@
-elds at 60fps | ✅ | ❌ | ❌ |
+fps | ✅ | ❌ | ❌ |
 
 > [!NOTE]
 > Competitor sizes change between releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
