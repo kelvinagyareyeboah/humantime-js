@@ -1,6 +1,4 @@
-
-
-## 🆚 How it compares
+w it compares
 
 | Feature | KayForms | React Hook Form | Formik |
 |---|:---:|:---:|:---:|
