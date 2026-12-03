@@ -1,6 +1,4 @@
-
-
-| Feature | KayForms | React Hook Form | Formik |
+rms | React Hook Form | Formik |
 |---|:---:|:---:|:---:|
 | ⏳ Time travel debugging | ✅ | ❌ | ❌ |
 | 🌍 Framework agnostic | ✅ | ❌ React only | ❌ React only |
