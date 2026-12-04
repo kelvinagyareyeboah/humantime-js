@@ -1,4 +1,4 @@
-ut {...form.password.bind} type="password" placeholder="Password" />
+ord.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
       <button ty
 No `regist
