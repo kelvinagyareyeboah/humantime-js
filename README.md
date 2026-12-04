@@ -1,9 +1,7 @@
 
       {form.password.error && <span className="error">{form.password.er
       <button ty
-No `regist
-KayForms records every keystroke, every validation error, and every asyn. From there you can:
-
+No `
 - ⏪ **Rewind** any number of steps
 - 📤 **Export** the full timeline as JSON
 - 📥 **Import** it on any machine
