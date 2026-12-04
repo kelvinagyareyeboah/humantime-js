@@ -2,8 +2,7 @@ ut {...form.password.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
       <button type="submit```
 
-No `register()`. No `watch()`. No 
-> *"It's 
+No `register()`. No `watc
 KayForms records every keystroke, every validation error, and every asyn. From there you can:
 
 - ⏪ **Rewind** any number of steps
