@@ -1,4 +1,4 @@
-elte, angular, vanilla
+ular, vanilla
 ```
 
 ### Your first form
