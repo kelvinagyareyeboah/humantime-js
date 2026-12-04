@@ -1,4 +1,4 @@
-reateForm({
+
     email:    field('', [required(), email()]),
     password: f(8)]),
   });
