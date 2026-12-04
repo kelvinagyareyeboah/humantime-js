@@ -3,9 +3,7 @@ i
     U->>H: exportHistory()
     H-->>U: timeline.json
     Note over U,H: Dev
-    F->>F: replay exact steps
-```
-
+    F->>F: replay e
 ### Enable it
 
 ```tsx
