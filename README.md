@@ -1,4 +1,4 @@
-/bundlephobia.com) for current numbers.
+a.com) for current numbers.
 
 ## ⚡ Quick Start
 
