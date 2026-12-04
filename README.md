@@ -1,5 +1,4 @@
-
-    emaild('', [required(), email()]),
+ [required(), email()]),
     password: f(8)]),
   });
 
