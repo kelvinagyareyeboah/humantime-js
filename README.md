@@ -1,4 +1,4 @@
-ield } from '@kayforms/react';
+yforms/react';
 import { required, email, minLength } from '@kayforms/core';
 
 function SignupForm() {
