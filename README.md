@@ -1,15 +1,10 @@
 {...form.email.bind} placeholder=
       <input {...form.password.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
-      <button type="submit" d
-    </form>
-  );
-}
-```
+      <button type="submit```
 
-No `register()`. No `watch()`. No controlled-vs-uncontrolled decisions.
-
-## ⏳ Time Travel Debugging
+No `register()`. No `watch()`. No controlled-vs-uncontrolled decisi
+## ⏳ Time
 
 > *"It's like a dashcam for your forms."*
 
