@@ -1,5 +1,4 @@
-
-    participant H as Hi
+i
     U->>F: s    Note over U,H: Bug reported
     U->>H: exportHistory()
     H-->>U: timeline.json
