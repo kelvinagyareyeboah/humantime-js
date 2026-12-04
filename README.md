@@ -1,4 +1,4 @@
-a.com) for current numbers.
+current numbers.
 
 ## ⚡ Quick Start
 
