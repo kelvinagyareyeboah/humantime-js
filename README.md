@@ -5,7 +5,7 @@
     U->>H: exportHistory()
     H-->>U: timeline.json
     Note over U,H: Developer side
-    H->>F: importHistory(json)
+    H->>F: import
     F->>F: replay exact steps
 ```
 
