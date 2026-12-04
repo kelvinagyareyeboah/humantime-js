@@ -1,8 +1,6 @@
 ]),
     password: f(8)]),
-  });
-
-  return (
+  
     <form onSubmit={form.handleSubmit}>
       <input {...form.email.bind} placeholder=
       <input {...form.password.bind} type="password" placeholder="Password" />
