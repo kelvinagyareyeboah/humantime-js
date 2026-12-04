@@ -1,4 +1,4 @@
-worl @kayforms/react   # or vue, solid, svelte, angular, vanilla
+s/react   # or vue, solid, svelte, angular, vanilla
 ```
 
 ### Your first form
