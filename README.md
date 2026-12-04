@@ -1,8 +1,5 @@
 yforms/react';
-import { required, email, minLength } from '@kayforms/core';
-
-function SignupForm() {
-  const form = createForm({
+import { required, email, minLength } from '@kayforms/  const form = createForm({
     email:    field('', [required(), email()]),
     password: field('', [minLength(8)]),
   });
