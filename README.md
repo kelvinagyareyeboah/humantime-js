@@ -1,7 +1,6 @@
 
       {form.password.error && <span className="error">{form.password.er
-      <button ty
-No `
+      
 - ⏪ **Rewind** any number of steps
 - 📤 **Export** the full JSON
 - 📥 **Import** it on any machine
