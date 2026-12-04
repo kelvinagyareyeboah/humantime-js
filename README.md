@@ -1,5 +1,4 @@
-
-import { createForm, field } from '@kayforms/react';
+eateForm, field } from '@kayforms/react';
 import { required, email, minLength } from '@kayforms/core';
 
 function SignupForm() {
