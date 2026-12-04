@@ -3,9 +3,7 @@ i
     U->>H: exportHistory()
         
 ### E
-import { createForm, field, enableTimeTravel } from '@kayforms/react';
-
-function DebuggableForm() {
+import { createForm, field, enableTimeTravel } from '@kayforms/react
   const form = createForm({
     email:    field(''),
     password: field(''),
