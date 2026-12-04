@@ -4,9 +4,7 @@ i
     H-->>U: timeline.json
     Note over U,H: Dev
     F->>F: replay e
-### Enable it
-
-```tsx
+### E
 import { createForm, field, enableTimeTravel } from '@kayforms/react';
 
 function DebuggableForm() {
