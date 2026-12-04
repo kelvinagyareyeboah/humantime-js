@@ -1,4 +1,4 @@
-s/react   # or vue, solid, svelte, angular, vanilla
+# or vue, solid, svelte, angular, vanilla
 ```
 
 ### Your first form
