@@ -1,4 +1,4 @@
-[Bundlephobia](https://bundlephobia.com) for current numbers.
+hobia](https://bundlephobia.com) for current numbers.
 
 ## ⚡ Quick Start
 
