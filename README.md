@@ -1,4 +1,4 @@
-/  const form = createForm({
+reateForm({
     email:    field('', [required(), email()]),
     password: field('', [minLength(8)]),
   });
