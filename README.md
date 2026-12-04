@@ -1,4 +1,4 @@
- [required(), email()]),
+), email()]),
     password: f(8)]),
   });
 
