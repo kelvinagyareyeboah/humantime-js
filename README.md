@@ -2,9 +2,7 @@ ut {...form.password.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
       <button type="submit```
 
-No `register()`. No `watch()`. No controlled-vs-uncontrolled decisi
-## ⏳ Time
-
+No `register()`. No `watch()`. No controlled-vs-uncontrolled de
 > *"It's like a dashcam for your forms."*
 
 KayForms records every keystroke, every validation error, and every async call on a timeline. From there you can:
