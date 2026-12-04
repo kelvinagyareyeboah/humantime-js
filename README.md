@@ -3,7 +3,7 @@
 - numbe
 - 📥 **Import** it on    participant F as Form
     participant H as History
-    U->>F: types "kay@"
+    U->>F
     F->>
     U->>F: submits
     F->>H: record(validation error)
