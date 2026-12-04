@@ -1,4 +1,4 @@
-or sizes change between releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
+change between releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
 
 ## ⚡ Quick Start
 
