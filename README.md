@@ -3,11 +3,8 @@ i
     U->>H: exportHistory()
         
 ### E
-import { createForm, field, enableTimeTravel } from '@kayforms/react
-  const form = createForm({
-    email:    field(''),
-    password: field(''),
-  });
+import { createForm, field, enableTimeTravel } f    password: field(''),
+  
 
   enableTimeTravel(form, { maxHistory: 100 });
 
