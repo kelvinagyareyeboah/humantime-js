@@ -1,5 +1,4 @@
 
-> [!NOTE]
 > Competitor sizes change between releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
 
 ## ⚡ Quick Start
