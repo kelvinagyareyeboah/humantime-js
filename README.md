@@ -3,7 +3,7 @@
       <button ty
 No `
 - ⏪ **Rewind** any number of steps
-- 📤 **Export** the full timeline as JSON
+- 📤 **Export** the full JSON
 - 📥 **Import** it on any machine
 - 🔁 **Replay** the exact bug your user saw, on your laptop
 
