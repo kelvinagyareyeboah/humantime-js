@@ -1,6 +1,6 @@
 
       {form.password.error && <span className="error">{forma
-- ⏪ **Rewind** any numbe
+- numbe
 - 📥 **Import** it on    participant F as Form
     participant H as History
     U->>F: types "kay@"
