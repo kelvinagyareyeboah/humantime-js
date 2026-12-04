@@ -4,7 +4,7 @@
 - 📥 **Import** it on    participant F as Form
     participant H as History
     U->>F: types "kay@"
-    F->>H: record(change)
+    F->>
     U->>F: submits
     F->>H: record(validation error)
     Note over U,H: Bug reported
