@@ -3,7 +3,7 @@
     U->>F: s    Note over U,H: Bug reported
     U->>H: exportHistory()
     H-->>U: timeline.json
-    Note over U,H: Developer si
+    Note over U,H: Dev
     F->>F: replay exact steps
 ```
 
