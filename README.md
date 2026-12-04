@@ -3,7 +3,7 @@ ut {...form.password.bind} type="password" placeholder="Password" />
       <button type="submit```
 
 No `register()`. No `watch()`. No 
-> *"It's like a dashcam for 
+> *"It's 
 KayForms records every keystroke, every validation error, and every async call on a timeline. From there you can:
 
 - ⏪ **Rewind** any number of steps
