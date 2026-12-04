@@ -1,5 +1,4 @@
-
-# Core (required)
+red)
 npm install @kayforms/core
 
 # Pick your framework
