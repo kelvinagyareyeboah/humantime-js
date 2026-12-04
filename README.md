@@ -1,4 +1,4 @@
-pant F as Form
+Form
     participant H as Hi
     U->>F: s    Note over U,H: Bug reported
     U->>H: exportHistory()
