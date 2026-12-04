@@ -1,7 +1,4 @@
 
-m
-
-```tsx
 import { createForm, field } from '@kayforms/react';
 import { required, email, minLength } from '@kayforms/core';
 
