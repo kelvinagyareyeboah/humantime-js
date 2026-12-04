@@ -1,4 +1,4 @@
-email, minLength } from '@kayforms/  const form = createForm({
+Length } from '@kayforms/  const form = createForm({
     email:    field('', [required(), email()]),
     password: field('', [minLength(8)]),
   });
