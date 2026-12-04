@@ -2,12 +2,8 @@
       {form.password.error && <span className="error">{forma
 - numbe
 - 📥 **Import** it on    participant F as Form
-    participant H as History
-    U->>F
-    F->>
-    U->>F: submits
-    F->>H: record(validation error)
-    Note over U,H: Bug reported
+    participant H as Hi
+    U->>F: s    Note over U,H: Bug reported
     U->>H: exportHistory()
     H-->>U: timeline.json
     Note over U,H: Developer side
