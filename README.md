@@ -1,5 +1,4 @@
-
-      {form.password.error && <span className="error">{forma
+rror && <span className="error">{forma
 - numbe
 - 📥 **Import** it on    participant F as Form
     participant H as Hi
