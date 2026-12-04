@@ -1,7 +1,5 @@
 
 
-###
-
 ```bash
 # Core (required)
 npm install @kayforms/core
