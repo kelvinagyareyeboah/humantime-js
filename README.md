@@ -1,4 +1,4 @@
-hobia](https://bundlephobia.com) for current numbers.
+/bundlephobia.com) for current numbers.
 
 ## ⚡ Quick Start
 
