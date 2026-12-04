@@ -1,5 +1,4 @@
-rror && <span className="error">{forma
-- numbe
+
 - 📥 **Import** it on    participant F as Form
     participant H as Hi
     U->>F: s    Note over U,H: Bug reported
