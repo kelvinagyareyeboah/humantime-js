@@ -1,5 +1,5 @@
 
-    email:    field('', [required(), email()]),
+    emaild('', [required(), email()]),
     password: f(8)]),
   });
 
