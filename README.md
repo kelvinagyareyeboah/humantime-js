@@ -1,4 +1,4 @@
-ayforms/core
+s/core
 
 # Pick your framework
 npm install @kayforms/react   # or vue, solid, svelte, angular, vanilla
