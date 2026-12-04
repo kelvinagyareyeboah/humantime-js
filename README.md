@@ -1,9 +1,7 @@
 i
     U->>F: s    Note over U,H: Bug reported
     U->>H: exportHistory()
-    H--
-    Note over U,H: Dev
-    
+        
 ### E
 import { createForm, field, enableTimeTravel } from '@kayforms/react';
 
