@@ -1,5 +1,4 @@
-work
-npm install @kayforms/react   # or vue, solid, svelte, angular, vanilla
+worl @kayforms/react   # or vue, solid, svelte, angular, vanilla
 ```
 
 ### Your first form
