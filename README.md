@@ -1,7 +1,6 @@
 ut {...form.password.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
-      <button type="submit```
-
+      <button ty
 No `register()`. No `watc
 KayForms records every keystroke, every validation error, and every asyn. From there you can:
 
