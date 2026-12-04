@@ -1,8 +1,7 @@
 
       {form.password.error && <span className="error">{form.password.er
       
-- ⏪ **Rewind** any number of steps
-- 📤 **Export** the full JSON
+- ⏪ **Rewind** any numbe
 - 📥 **Import** it on any machine
 - 🔁 **Replay** the exact bug your user saw, on your laptop
 
