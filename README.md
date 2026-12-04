@@ -1,4 +1,4 @@
-etween releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
+n releases. Check [Bundlephobia](https://bundlephobia.com) for current numbers.
 
 ## ⚡ Quick Start
 
