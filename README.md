@@ -1,6 +1,6 @@
 reateForm({
     email:    field('', [required(), email()]),
-    password: field('', [minLength(8)]),
+    password: f(8)]),
   });
 
   return (
