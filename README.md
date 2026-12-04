@@ -1,4 +1,4 @@
-bmit={form.handleSubmit}>
+orm.handleSubmit}>
       <input {...form.email.bind} placeholder=
       <input {...form.password.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
