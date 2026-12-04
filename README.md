@@ -7,7 +7,7 @@
       <input {...form.email.bind} placeholder=
       <input {...form.password.bind} type="password" placeholder="Password" />
       {form.password.error && <span className="error">{form.password.er
-      <button type="submit" disabled={!form.isValid()}>
+      <button type="submit" disable
         Sign up
       </button>
     </form>
