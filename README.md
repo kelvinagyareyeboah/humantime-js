@@ -1,11 +1,7 @@
 
       {form.password.error && <span className="error">{forma
 - ⏪ **Rewind** any numbe
-- 📥 **Import** it on any m
-```mermaid
-sequenceDiagram
-    participant U as User
-    participant F as Form
+- 📥 **Import** it on    participant F as Form
     participant H as History
     U->>F: types "kay@"
     F->>H: record(change)
