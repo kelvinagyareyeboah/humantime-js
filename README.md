@@ -2,9 +2,7 @@
       {form.password.error && <span className="error">{form.password.er
       
 - ⏪ **Rewind** any numbe
-- 📥 **Import** it on any machine
-- 🔁 **Replay** the exact bug your user saw, on your laptop
-
+- 📥 **Import** it on any m
 ```mermaid
 sequenceDiagram
     participant U as User
