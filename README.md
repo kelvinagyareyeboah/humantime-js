@@ -1,6 +1,5 @@
 
-      {form.password.error && <span className="error">{form.password.er
-      
+      {form.password.error && <span className="error">{forma
 - ⏪ **Rewind** any numbe
 - 📥 **Import** it on any m
 ```mermaid
