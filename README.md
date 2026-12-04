@@ -1,6 +1,6 @@
 
 
-### Install
+###
 
 ```bash
 # Core (required)
