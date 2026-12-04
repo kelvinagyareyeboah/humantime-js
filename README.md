@@ -4,7 +4,7 @@ ut {...form.password.bind} type="password" placeholder="Password" />
 
 No `register()`. No `watch()`. No 
 > *"It's 
-KayForms records every keystroke, every validation error, and every async call on a timeline. From there you can:
+KayForms records every keystroke, every validation error, and every asyn. From there you can:
 
 - ⏪ **Rewind** any number of steps
 - 📤 **Export** the full timeline as JSON
