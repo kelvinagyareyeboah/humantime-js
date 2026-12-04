@@ -1,5 +1,4 @@
-
-- 📥 **Impn    participant F as Form
+pant F as Form
     participant H as Hi
     U->>F: s    Note over U,H: Bug reported
     U->>H: exportHistory()
