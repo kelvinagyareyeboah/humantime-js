@@ -1,4 +1,4 @@
-# or vue, solid, svelte, angular, vanilla
+ue, solid, svelte, angular, vanilla
 ```
 
 ### Your first form
