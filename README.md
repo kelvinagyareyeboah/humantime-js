@@ -1,4 +1,4 @@
-="Password" />
+
       {form.password.error && <span className="error">{form.password.er
       <button ty
 No `regist
