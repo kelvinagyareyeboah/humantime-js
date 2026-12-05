@@ -1,6 +1,6 @@
  {...form.password.bind} type="password" placeholder="Password" />
         <button type="submit">Submit</button>
-      </fo        <button onClick={() => form.undo()}>⏪ Undo</button>
+      </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => form.redo()}>⏩ Redo<}
 ```js
 // Attach this JSON to your GitHub issue and we can replay it exactly
