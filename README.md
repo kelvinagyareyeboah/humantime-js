@@ -3,11 +3,7 @@
         <button type="submit">Submit</button>
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => const t
-console.log(JSO
-#s
->
-> 
-
+console.log(J
 KayForms runs anywhere JavaSc
 
 | Framework | Package | Status |
