@@ -1,4 +1,4 @@
- maxHistory: 100 });
+
 
   return (
     <div>
