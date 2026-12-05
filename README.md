@@ -7,7 +7,7 @@ console.log(J
 KayFo| ⚛️ React | `@kayforms/react` | ✅ Stable |
 | 💚 Vue | `@kayforms/vue`
 | 🔥 Solid | `@kayforms/solid` 
-| 🔶 Svelte | `@kayforms/svelte` | ✅ Stable 
+| 🔶 Svelte | `@kayforms/svelte` | 
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
 | 🟨 Vanilla | `@kayforms/vanilla` | ✅ Stable |
 
