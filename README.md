@@ -1,4 +1,4 @@
-  Note over U,H: Bug reported
+ver U,H: Bug reported
     U->>H: exportHistory()
         
 ### E
