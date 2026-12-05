@@ -1,4 +1,4 @@
-laceholder="Email" />
+"Email" />
         <input {...form.password.bind} type="password" placeholder="Password" />
         <button type="submit">Submit</button>
       </form>
