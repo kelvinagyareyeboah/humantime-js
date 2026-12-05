@@ -1,5 +1,4 @@
-"Emai
-        <input {...form.password.bind} type="password" placeholder="Password" />
+ {...form.password.bind} type="password" placeholder="Password" />
         <button type="submit">Submit</button>
       </form>
 
