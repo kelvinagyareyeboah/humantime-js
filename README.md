@@ -7,7 +7,7 @@ KayFo| ⚛️ React | `@kayforms/
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
 | 🟨 Vanilla
 npm install @kayforms/core          # always required
-npm install @kayforms/[framework]   # your choice
+npm install @kayforms/[framework]
 npm install @kayforms/devtools      # optional Chrome DevTools panel
 ```
 
