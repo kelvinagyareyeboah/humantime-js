@@ -2,7 +2,7 @@
         <button type="submit">Submit</button>
       </fo        <button onClick={() => form.undo()}>⏪ Undo</button>
         <button onClick={() => form.redo()}>⏩ Redo</button>
-        <button onClick={() => console.log(form.exportHistory())}>📤 Export</button>
+        <button onClick={() => console.log(form.exportHistory())}>
       </div>
     </div>
   );
