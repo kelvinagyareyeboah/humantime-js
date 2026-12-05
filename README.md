@@ -5,7 +5,7 @@
         <button onClick={() => co
 KayFo| ⚛️ React | `@kayforms/react` | ✅
 |
-| 🔶 Svelte | `@k
+| 
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
 | 🟨 Vanilla | `@kayforms/vanilla`
 ```bash
