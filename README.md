@@ -1,7 +1,5 @@
 
-  
-
-  enableTimeTravel(form, { maxHistory: 100 });
+eTravel(form, { maxHistory: 100 });
 
   return (
     <div>
