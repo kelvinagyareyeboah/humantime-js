@@ -7,7 +7,7 @@
 ## 🧠 Architecture
 
 ```m    I[Input events] --> S[Field signals]
-    S --> V[Validators<br/>sync + async]
+    S --> V[Validators<br/
     S --> T[(Time travel<br/>history)]
     S --> A[Framework adapter]
     A --> R[Only the changed<br/>field re-renders]
