@@ -8,8 +8,8 @@ KayForms runs
 | Framework | Package |
 | ⚛️ React | `@kayforms/react` | ✅ Stable |
 | 💚 Vue | `@kayforms/vue` | ✅ Stable |
-| 🔥 Solid | `@kayforms/solid` | ✅ Stable |
-| 🔶 Svelte | `@kayforms/svelte` | ✅ Stable |
+| 🔥 Solid | `@kayforms/solid` 
+| 🔶 Svelte | `@kayforms/svelte` | ✅ Stable 
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
 | 🟨 Vanilla | `@kayforms/vanilla` | ✅ Stable |
 
