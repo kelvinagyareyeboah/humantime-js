@@ -5,9 +5,7 @@
         <button onClick={() => const t
 console.log(JSON.stri
 
-> [!WARNING]
-> Timelines record what users type, including passwords and personal data. Strip or mask sensitive fields before sharing an export, and keep time travel off in production unless 
-
+> [!W
 ## 📦 Framework Support
 
 KayForms runs anywhere JavaScript runs.
