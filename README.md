@@ -5,7 +5,7 @@
         <button onClick={() => co
 KayFo| ⚛️ React | `@kayforms/react` | ✅ Stable |
 | 💚 Vue | `@kayforms/vue`
-| 🔥 Solid | `@kayforms/solid` 
+| 🔥 Solid | `@kayform
 | 🔶 Svelte | `@kayforms/svelte` | 
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
 | 🟨 Vanilla | `@kayforms/vanilla` | ✅ Stable |
