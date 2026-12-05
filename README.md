@@ -1,4 +1,4 @@
- {...form.password.bind} type="password" placeholder="Password" />
+d.bind} type="password" placeholder="Password" />
         <button type="submit">Submit</button>
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => form.re
