@@ -5,7 +5,7 @@
         <button onClick={() => const t
 console.log(J
 KayFo| ⚛️ React | `@kayforms/react` | ✅ Stable |
-| 💚 Vue | `@kayforms/vue` | ✅ Stable |
+| 💚 Vue | `@kayforms/vue`
 | 🔥 Solid | `@kayforms/solid` 
 | 🔶 Svelte | `@kayforms/svelte` | ✅ Stable 
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
