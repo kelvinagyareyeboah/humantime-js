@@ -5,7 +5,7 @@
         <button onClick={() => co
 KayFo| ⚛️ React | `@kayforms/
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
-| 🟨 Vanilla | `@kayforms/vanilla`
+| 🟨 Vanilla | `@ka
 ```bash
 npm install @kayforms/core          # always required
 npm install @kayforms/[framework]   # your choice
