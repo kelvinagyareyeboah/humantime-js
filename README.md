@@ -1,5 +1,4 @@
-
-eTravel(form, { maxHistory: 100 });
+ maxHistory: 100 });
 
   return (
     <div>
