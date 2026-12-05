@@ -8,7 +8,7 @@ console.log(JSON.stri
 > [!W
 ## 📦 Framework Support
 
-KayForms runs anywhere JavaScript runs.
+KayForms runs anywhere JavaSc
 
 | Framework | Package | Status |
 |---|---|:---:|
