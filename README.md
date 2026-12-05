@@ -5,8 +5,7 @@
         <button onClick={() => form.re
 // Attach this JSON to your GitHub issue and we can replay it exactly
 const t
-console.log(JSON.stringify(time
-```
+console.log(JSON.stri
 
 > [!WARNING]
 > Timelines record what users type, including passwords and personal data. Strip or mask sensitive fields before sharing an export, and keep time travel off in production unless you need it.
