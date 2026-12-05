@@ -4,8 +4,7 @@
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => const t
 console.log(J
-KayForms runs anywhere JavaSc
-
+KayForms runs 
 | Framework | Package |
 | ⚛️ React | `@kayforms/react` | ✅ Stable |
 | 💚 Vue | `@kayforms/vue` | ✅ Stable |
