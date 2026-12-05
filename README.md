@@ -7,8 +7,7 @@ KayFo| ⚛️ React | `@kayforms/react` | ✅
 | 🔥 Solid | `@kayform
 | 🔶 Svelte | `@k
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
-| 🟨 Vanilla | `@kayforms/vanilla` | ✅ Stable |
-
+| 🟨 Vanilla | `@kayforms/vanilla`
 ```bash
 npm install @kayforms/core          # always required
 npm install @kayforms/[framework]   # your choice
