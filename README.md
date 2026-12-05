@@ -6,9 +6,7 @@
 
 ## 🧠 Architecture
 
-```mermaid
-flowchart LR
-    I[Input events] --> S[Field signals]
+```m    I[Input events] --> S[Field signals]
     S --> V[Validators<br/>sync + async]
     S --> T[(Time travel<br/>history)]
     S --> A[Framework adapter]
