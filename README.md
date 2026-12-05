@@ -1,9 +1,6 @@
  {...form.password.bind} type="password" placeholder="Password" />
         <button type="submit">Submit</button>
-      </form>
-
-      <div className="debug-controls">
-        <button onClick={() => form.undo()}>⏪ Undo</button>
+      </fo        <button onClick={() => form.undo()}>⏪ Undo</button>
         <button onClick={() => form.redo()}>⏩ Redo</button>
         <button onClick={() => console.log(form.exportHistory())}>📤 Export</button>
       </div>
