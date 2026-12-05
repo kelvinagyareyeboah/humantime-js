@@ -4,7 +4,7 @@
         <button onClick={() => form.re
 // Attach this JSON to your GitHub issue and we can replay it exactly
 const timeline = form.exp
-console.log(JSON.stringify(timeline, null, 2));
+console.log(JSON.stringify(time
 ```
 
 > [!WARNING]
