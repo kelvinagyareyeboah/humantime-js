@@ -3,9 +3,7 @@
         <button type="submit">Submit</button>
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => co
-KayFo| ⚛️ R
-npm install @kayforms/core          # alwaynpm install @kayforms/devt
-```
+KayFo| ```
 
 ## 🧠 Architecture
 
