@@ -4,12 +4,7 @@ pe="submit">Submit</button>
     S --> V[Validators<br/
     S --> T[(Time travel<br/>history)]
     S --> A[Framework adapter]
-    A --> R[Only the cEach field is its own signal. When one changes, only the components reading that field update. Nothing else re-renders.
-
-## 📖 API Reference
-
-<details open>
-<summary><b>🧱 Core: createForm</b></summary>
+    A --> R[Only the cEach field is its own signal. When one changes, only the components reading that field update. Nothing else r<summary><b>🧱 Core: createForm</b></summary>
 
 ```ts
 import { createForm, field, fieldGroup, fieldArray } from '@kayforms/core';
