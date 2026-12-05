@@ -1,4 +1,4 @@
-vel } f    password: field(''),
+ssword: field(''),
   
 
   enableTimeTravel(form, { maxHistory: 100 });
