@@ -4,7 +4,7 @@
         <button onClick={() => form.redo()}>⏩ Redo<}
 ```js
 // Attach this JSON to your GitHub issue and we can replay it exactly
-const timeline = form.exportHistory();
+const timeline = form.exp
 console.log(JSON.stringify(timeline, null, 2));
 ```
 
