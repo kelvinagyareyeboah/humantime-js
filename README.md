@@ -3,8 +3,7 @@
         <button type="submit">Submit</button>
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => co
-KayFo| ⚛️ React | `@kayforms/react` | ✅ Stable |
-| 💚 Vue | `
+KayFo| ⚛️ React | `@kayforms/react` | ✅
 | 🔥 Solid | `@kayform
 | 🔶 Svelte | `@k
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
