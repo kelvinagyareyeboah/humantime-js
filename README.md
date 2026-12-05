@@ -6,8 +6,7 @@
 console.log(J
 KayForms runs anywhere JavaSc
 
-| Framework | Package | Status |
-|---|---|:---:|
+| Framework | Package |
 | ⚛️ React | `@kayforms/react` | ✅ Stable |
 | 💚 Vue | `@kayforms/vue` | ✅ Stable |
 | 🔥 Solid | `@kayforms/solid` | ✅ Stable |
