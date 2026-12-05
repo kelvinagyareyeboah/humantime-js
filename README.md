@@ -1,6 +1,4 @@
 
-
-  return (
     <div>
       <form onSubmit={form.handleSubmit}>
         <input {...form.email.bind} placeholder="Email" />
