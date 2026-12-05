@@ -1,5 +1,4 @@
-
-import { createForm, field, enableTimeTravel } f    password: field(''),
+ createForm, field, enableTimeTravel } f    password: field(''),
   
 
   enableTimeTravel(form, { maxHistory: 100 });
