@@ -4,7 +4,7 @@
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => co
 KayFo| ⚛️ React | 
-| 🔴 Angular | `@kayforms/angular` | ✅ Stable |
+| 🔴 Angular | `@kayforms/angular`
 | 🟨 Vanilla
 npm install @kayforms/core          # alwaynpm install @kayforms/devtools      # optional Chrome DevTools panel
 ```
