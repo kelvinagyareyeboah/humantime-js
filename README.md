@@ -4,7 +4,7 @@
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => co
 KayFo| ⚛️ R
-npm install @kayforms/core          # alwaynpm install @kayforms/devtools      # optional Chrome DevTools panel
+npm install @kayforms/core          # alwaynpm install @kayforms/devtools      panel
 ```
 
 ## 🧠 Architecture
