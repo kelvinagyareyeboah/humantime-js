@@ -1,5 +1,4 @@
 
-    <div>
       <form onSubmit={form.handleSubmit}>
         <input {...form.email.bind} placeholder="Email" />
         <input {...form.password.bind} type="password" placeholder="Password" />
