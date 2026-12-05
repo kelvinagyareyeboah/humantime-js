@@ -3,8 +3,7 @@
         <button type="submit">Submit</button>
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <button onClick={() => co
-KayFo| ⚛️ React | 
-| 🔴 Angu
+KayFo| ⚛️ R
 npm install @kayforms/core          # alwaynpm install @kayforms/devtools      # optional Chrome DevTools panel
 ```
 
