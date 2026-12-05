@@ -1,6 +1,4 @@
-s
-
-        <input {...form.email.bind} placeholder="Email" />
+.form.email.bind} placeholder="Email" />
         <input {...form.password.bind} type="password" placeholder="Password" />
         <button type="submit">Submit</button>
       </form>
