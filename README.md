@@ -6,7 +6,7 @@
 KayFo| ⚛️ React | `@kayforms/react` | ✅ Stable |
 | 💚 Vue | `@kayforms/vue`
 | 🔥 Solid | `@kayform
-| 🔶 Svelte | `@kayforms/svelte` | 
+| 🔶 Svelte | `@k
 | 🔴 Angular | `@kayforms/angular` | ✅ Stable |
 | 🟨 Vanilla | `@kayforms/vanilla` | ✅ Stable |
 
