@@ -5,9 +5,7 @@ form.importHi
 import { required, email, minLength, maxLength, pattern, match } from const form = createForm({
   username: f
   password: field('', [required(), minLength(8), m
-  confirm:  field('', [match('password')]),
-});
-```
+  confirm:  field('', [match('pas
 
 </details>
 
