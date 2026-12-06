@@ -8,8 +8,7 @@ form.setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
 form.validate()            // → run all validators
 form.isValid()             // → boolean
-form.subscribe(callback)   // → unsubscribe function
-```
+form.subscribe(callback)   // → unsu
 
 </details>
 
