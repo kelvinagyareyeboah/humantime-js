@@ -1,6 +1,5 @@
 </butto
-      </fo        <button onClick={() => form.undo()}>⏪ Undon>
-        <butt
+      </fo        <button onClick={() => form.undo()}
     S --> V[
     S --> T[
     A --> R[Only the cEach field is its own signal. When one changes, only the components rield update. Nothing else r<summary><b>🧱 Core: createForm<
