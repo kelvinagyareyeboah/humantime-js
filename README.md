@@ -4,7 +4,7 @@
     S --> V[
     S --> T[
     A --> R[Only the cEach field is its own signal. When one changes, only the components reading that field update. Nothing else r<summary><b>🧱 Core: createForm<
-import { createForm, field, fieldGroup, fieldArray } from '@kayfo
+import { createForm, field, fieldGroup, fieldArray } from 
 
 const form = createForm(schema, options);
 
