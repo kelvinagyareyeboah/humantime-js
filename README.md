@@ -4,7 +4,7 @@ import { required, email, minLength, maxLength, pattern, match } from const form
   passwo
 <summary><b>🌐 Custom async validators</b></summary>
 A validator returns an error message, or
-const uniqueUsername = async (value: string) => {
+const uniqueUsername = async (value: 
   const res = await fetch(`/api/users/ch
   const { exists } =
   return exists ? 'Username is already taken' : null;
