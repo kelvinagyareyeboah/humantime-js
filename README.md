@@ -1,5 +1,4 @@
-id()             //
-<summary><b>⏳form.redo()                // step forward
+id() ⏳form.redo()                // step forward
 form.jumpT
 form.getHistory()          // → full history array
 form.clearHistory()        // wipe the timeline
