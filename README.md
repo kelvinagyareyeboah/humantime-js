@@ -1,7 +1,7 @@
 
 <summary><b>✅ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from const form
-  password: field('', [required(), m
+  password: field('', [r
 </d
 <summary><b>🌐 Custom async validators</b></summary>
 
