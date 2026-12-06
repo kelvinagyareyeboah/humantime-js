@@ -1,9 +1,7 @@
 import { crform.setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
 form.validate()    
-form.isValid()             // → boolean
-form.subscribe(callback) 
-
+form.isValid()             // → boo
 </details>
 
 <details>
