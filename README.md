@@ -4,7 +4,7 @@
     A --> R[Only the cEach field is its own signal. When one changes, only the components rield update. Nothing else r<summary><b>🧱 Core: createForm<
 import { createForm, field, fi
 const form = cre
-form.getValue()           o
+form.getV
 form.setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
 form.validate()            // → run all validators
