@@ -5,7 +5,7 @@ form.isValid()             //
 <summary><b>⏳ Time tr
 enableTimeTravel(form, { 
 form.redo()                // step forward
-form.jumpTo(index)         // jump to a 
+form.jumpTo(index)         /
 form.getHistory()          // → full history array
 form.clearHistory()        // wipe the timeline
 form.exportHistory()       // → JSON string
