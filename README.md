@@ -1,7 +1,7 @@
 </butto
       </fo        <button onClick={() => form.undo()}
 
-    A --> R[Only the cEach field is its own signal. When one changes, only the components rield update. Nothing else r<summary><b>🧱 Core: createForm<
+    A --> R[Only the cEach field is its own signal. W, only the components rield update. Nothing else r<summary><b>🧱 Core: createForm<
 import { createForm, field, fi
 const form 
 form.setValue(data)        // ← set ent
