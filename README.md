@@ -3,7 +3,7 @@ form.reset()               // ← reset to initial values
 fo
 form.isValid()             //
 <summary><b>⏳form.redo()                // step forward
-form.jumpTo(index)         /
+form.jumpT
 form.getHistory()          // → full history array
 form.clearHistory()        // wipe the timeline
 form.exportHistory()       // → JSON string
