@@ -3,7 +3,7 @@ form.exportHistory()       // → JSON string
 form.importHi
 <summary><b>✅ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from const form = createForm({
-  username: field('', [required()]),
+  username: field(''
   email:    field('', [require
   password: field('', [required(), minLength(8), m
   confirm:  field('', [match('password')]),
