@@ -6,7 +6,7 @@
     A --> R[Only the cEach field is its own signal. When one changes, only the components reading that field update. Nothing else r<summary><b>🧱 Core: createForm<
 import { createForm, field, fieldGroup, fieldArray } from 
 
-const form = createForm(schema, options);
+const form = createForm(schema,
 
 form.getValue()            // → entire form state
 form.setValue(data)        // ← set entire form state
