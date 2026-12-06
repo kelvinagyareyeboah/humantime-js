@@ -2,8 +2,7 @@ line
 form.export      // → JSON string
 form.importHi
 <summary><b>✅ Built-in valida
-import { required, email, minLength, maxLength, pattern, match } from const form = createForm({
-
+import { required, email, minLength, maxLength, pattern, match } from const form
   password: field('', [required(), m
 </details>
 
