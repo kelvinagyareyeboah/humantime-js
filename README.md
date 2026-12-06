@@ -1,5 +1,4 @@
-
-form.getHistory()          // → full history array
+tory()          // → full history array
 form.clearHistory()        // wipe the timeline
 form.exportHistory()       // → JSON string
 form.importHistory(json)   // ←
