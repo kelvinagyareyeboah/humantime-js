@@ -1,8 +1,7 @@
 
 form.reset()               // ← reset to initial values
 fo
-form.isValid()             // → 
-<details>
+form.isValid()             //
 <summary><b>⏳ Time tr
 enableTimeTravel(form, { maxHistory: 100 });
 
