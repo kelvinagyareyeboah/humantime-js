@@ -1,5 +1,4 @@
-
-<summary><b>✅ Built-in valida
+ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from const form
   passwo
 <summary><b>🌐 Custom async validators</b></summary>
