@@ -1,4 +1,4 @@
-istory()        // wipe the timeline
+pe the timeline
 form.exportHistory()       // → JSON string
 form.importHi
 <summary><b>✅ Built-in valida
