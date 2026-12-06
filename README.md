@@ -6,7 +6,7 @@ form.isValid()             // →
 <summary><b>⏳ Time travel</b></sum
 enableTimeTravel(form, { maxHistory: 100 });
 
-form.undo()                // step back
+form.undo()           
 form.redo()                // step forward
 form.jumpTo(index)         // jump to a point in history
 form.getHistory()          // → full history array
