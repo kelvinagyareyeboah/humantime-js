@@ -1,7 +1,7 @@
 </butto
       </fo        <button onClick={() => 
     A --> R[Only the cEach field is its own signal. W, only the components rield update. Nothing else r<summary><b>🧱 Core: createForm<
-import { createForm, field, fi
+import { createFo
 const form 
 form.setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
