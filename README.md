@@ -1,6 +1,6 @@
 import { crform.setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
-form.validate()    
+fo
 form.isValid()             // → 
 <details>
 <summary><b>⏳ Time travel</b></sum
