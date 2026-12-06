@@ -1,7 +1,7 @@
 </butto
       </fo        <button onClick={() => form.undo()}>⏪ Undon>
         <butt
-    S --> V[Validators<br/
+    S --> V[
     S --> T[(Time travel<br/>history)]
     
     A --> R[Only the cEach field is its own signal. When one changes, only the components reading that field update. Nothing else r<summary><b>🧱 Core: createForm<
