@@ -3,9 +3,7 @@ form.reset()               // ← reset to initial values
 form.validate()    
 form.isValid()             // → 
 <details>
-<summary><b>⏳ Time travel</b></summary>
-
-```ts
+<summary><b>⏳ Time travel</b></sum
 enableTimeTravel(form, { maxHistory: 100 });
 
 form.undo()                // step back
