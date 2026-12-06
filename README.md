@@ -3,7 +3,7 @@
         <button onClick={()
     S --> V[Validators<br/
     S --> T[(Time travel<br/>history)]
-    S --> A[Frame
+    
     A --> R[Only the cEach field is its own signal. When one changes, only the components reading that field update. Nothing else r<summary><b>🧱 Core: createForm<
 import { createForm, field, fieldGroup, fieldArray } from '@kayforms/core';
 
