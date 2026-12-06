@@ -1,5 +1,4 @@
-
-form.reset()               // ← reset to initial values
+              // ← reset to initial values
 fo
 form.isValid()             //
 <summary><b>⏳form.redo()                // step forward
