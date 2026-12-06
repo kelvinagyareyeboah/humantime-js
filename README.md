@@ -3,8 +3,7 @@ form.reset()               // ← reset to initial values
 fo
 form.isValid()             //
 <summary><b>⏳ Time tr
-enableTimeTravel(form, { maxHistory: 100 });
-
+enableTimeTravel(form, { max
 form.undo()           
 form.redo()                // step forward
 form.jumpTo(index)         // jump to a 
