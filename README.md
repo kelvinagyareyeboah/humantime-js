@@ -3,7 +3,7 @@
     S --> V[
     S --> T[
     A --> R[Only the cEach field is its own signal. When one changes, only the components rield update. Nothing else r<summary><b>🧱 Core: createForm<
-import { createForm, field, fieldGroup, fi 
+import { createForm, field, fi
 
 const form = createForm(sche
 form.getValue()           o
