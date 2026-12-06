@@ -8,7 +8,7 @@ import { createForm, field, fieldGroup, fieldArray } from
 
 const form = createForm(schema,
 
-form.getValue()            // → entire form state
+form.getValue()           orm state
 form.setValue(data)        // ← set entire form state
 form.reset()               // ← reset to initial values
 form.validate()            // → run all validators
