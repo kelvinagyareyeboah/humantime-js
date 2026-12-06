@@ -7,7 +7,7 @@ import { createForm, field, fieldGroup, fi
 
 const form = createForm(sche
 form.getValue()           o
-form.setValue(data)        // ← set entire form state
+form.setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
 form.validate()            // → run all validators
 form.isValid()             // → boolean
