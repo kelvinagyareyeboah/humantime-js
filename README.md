@@ -1,7 +1,6 @@
 istory()        // wipe the timeline
 form.exportHistory()       // → JSON string
-form.importHistory(json)   
-<details>
+form.importHi
 <summary><b>✅ Built-in validators</b></summary>
 
 ```ts
