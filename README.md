@@ -1,9 +1,7 @@
 istory()        // wipe the timeline
 form.exportHistory()       // → JSON string
 form.importHi
-<summary><b>✅ Built-in validators</b></summary>
-
-```ts
+<summary><b>✅ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from '@kayforms/core';
 
 const form = createForm({
