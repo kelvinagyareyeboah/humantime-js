@@ -5,7 +5,7 @@ import { required, email, minLength, maxLength, pattern, match } from const form
 <summary><b>🌐 Custom async validators</b></summary>
 A validator returns an error message, or
 const uniqueUsername = async (value: string) => {
-  const res = await fetch(`/api/users/check/${value}`);
+  const res = await fetch(`/api/users/ch
   const { exists } =
   return exists ? 'Username is already taken' : null;
 };
