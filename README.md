@@ -1,5 +1,5 @@
 line
-form.exportHistory()       // → JSON string
+form.export      // → JSON string
 form.importHi
 <summary><b>✅ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from const form = createForm({
