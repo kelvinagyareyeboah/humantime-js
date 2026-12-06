@@ -2,9 +2,7 @@
 <summary><b>✅ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from const form
   password: field('', [required(), m
-</details>
-
-<details>
+</d
 <summary><b>🌐 Custom async validators</b></summary>
 
 A validator returns an error message, or `null` when the value is valid.
