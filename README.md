@@ -4,7 +4,7 @@ form.importHi
 <summary><b>✅ Built-in valida
 import { required, email, minLength, maxLength, pattern, match } from const form = createForm({
   username: field(''
-  email:    field('', [require
+  email:    fie
   password: field('', [required(), minLength(8), m
   confirm:  field('', [match('password')]),
 });
