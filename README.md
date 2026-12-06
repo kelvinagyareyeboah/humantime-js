@@ -7,7 +7,7 @@ enableTimeTravel(form, { maxHistory: 100 });
 
 form.undo()           
 form.redo()                // step forward
-form.jumpTo(index)         // jump to a point in history
+form.jumpTo(index)         // jump to a 
 form.getHistory()          // → full history array
 form.clearHistory()        // wipe the timeline
 form.exportHistory()       // → JSON string
