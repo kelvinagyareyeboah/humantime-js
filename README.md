@@ -6,7 +6,7 @@ import { required, email, minLength, maxLength, pattern, match } from '@kayforms
 
 const form = createForm({
   username: field('', [required()]),
-  email:    field('', [required(), email()]),
+  email:    field('', [require
   password: field('', [required(), minLength(8), maxLength(100)]),
   confirm:  field('', [match('password')]),
 });
