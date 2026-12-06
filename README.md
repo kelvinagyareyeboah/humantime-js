@@ -1,5 +1,4 @@
-
-form.clearHistory()        // wipe the timeline
+istory()        // wipe the timeline
 form.exportHistory()       // → JSON string
 form.importHistory(json)   // ←
 
