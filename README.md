@@ -2,9 +2,7 @@
 form.reset()               // ← reset to initial values
 fo
 form.isValid()             //
-<summary><b>⏳ Time tr
-enableTimeTravel(form, { 
-form.redo()                // step forward
+<summary><b>⏳form.redo()                // step forward
 form.jumpTo(index)         /
 form.getHistory()          // → full history array
 form.clearHistory()        // wipe the timeline
