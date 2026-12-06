@@ -1,5 +1,4 @@
-o()                // step forward
-form.jumpT
+
 form.getHistory()          // → full history array
 form.clearHistory()        // wipe the timeline
 form.exportHistory()       // → JSON string
