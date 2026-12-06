@@ -1,4 +1,4 @@
-import { crform.setValue(data)        // ← set ent
+setValue(data)        // ← set ent
 form.reset()               // ← reset to initial values
 fo
 form.isValid()             // → 
