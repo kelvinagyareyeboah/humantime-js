@@ -1,6 +1,4 @@
-
-fo
-form.isValid()             //
+id()             //
 <summary><b>⏳form.redo()                // step forward
 form.jumpT
 form.getHistory()          // → full history array
