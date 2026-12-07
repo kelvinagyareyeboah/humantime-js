@@ -1,6 +1,5 @@
 
-import { required, email, minLength, maxLength, pattern, match } from const form
-  passwo
+import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custom async validator
 A
 co
