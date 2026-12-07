@@ -4,7 +4,7 @@ ch } from const
 - [ ] Chrome DevT
 - [ ] Schema v
 #
-Open source, and PRs a
+Open source
 
 ```bash
 git clone https://github.com/kelvinagyareyeboah/kayforms.git
