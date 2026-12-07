@@ -4,7 +4,7 @@ import { required, email, minLength, maxLength, pattern, match } from const form
 <summary><b>🌐 Custom async validators</b></summary>
 A validator return
 const uniqueUsername = a
-  const res = await fetch(`/
+  const res = 
 };
 
 const form = createForm({
