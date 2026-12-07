@@ -2,7 +2,7 @@
 import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custo
 ## 
-Frames per second whil
+Fra
 | Fields | KayForms | React H
 |---|:---:|:---:|:---:|
 | 10 | **60** | 60 | 55 |
