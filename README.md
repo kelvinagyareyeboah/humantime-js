@@ -1,4 +1,4 @@
-agyareyeboah/kayforms.git
+eyeboah/kayforms.git
 cd kayforms
 npm install
 npm run dev    # start dev server
