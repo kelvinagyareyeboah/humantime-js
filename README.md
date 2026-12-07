@@ -1,5 +1,4 @@
-
-import { required, email, minLength, maxLength, pattern, match } from const
+uired, email, minLength, maxLength, pattern, match } from const
 <summary><b>
 | 500 | **60** | 52 | 28 |
 | 1,000+
