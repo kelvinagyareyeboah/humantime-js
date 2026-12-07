@@ -2,7 +2,7 @@
 import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>
 | 500 | **60** | 52 | 28 |
-| 1,000+ | **60**
+| 1,000+
 <sub>MacBook Pro M1 · Chrome 120 · avera. Reproduce them yourself in [`/benchmarks`](./benchmarks).</sub>
 
 ## 🗺️ Roadmap
