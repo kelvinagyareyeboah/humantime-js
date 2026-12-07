@@ -2,8 +2,7 @@ eyeboayforms.git
 cd kayforms
 npm install
 npm run dev    # star
-npm run test   # run 
-```
+npm run t
 
 - 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyareyeboah/kayforms/issues). We can replay it exactly.
 - 💡 **Have an idea?** Open a discussion before a PR so we can align first.
