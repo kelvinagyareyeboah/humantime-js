@@ -1,5 +1,4 @@
-eyeboayforms.git
-cd kayforms
+eyeboayform
 npm install
 npm run dev    # star
 npm run t
