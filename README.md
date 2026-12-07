@@ -2,10 +2,7 @@
 th, pattern, match } from const
 <summary><b>
 | 
-<sub>MacBook Pro M1 · Chr
-
-- [x] Core with fine-grained signals
-- [x] Adapters 
+<sub>MacBook Pro - [x] Adapters 
 - [x] Async validators
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod, Valibot)
