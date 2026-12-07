@@ -1,5 +1,4 @@
 
-<sub>MacBook Pro - [x] Ada
 - [ ] 
 
 ```bash
