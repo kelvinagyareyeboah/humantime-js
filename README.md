@@ -4,7 +4,7 @@ th, pattern, match } from const
 <sub>MacBook Pro - [x] Adapters 
 - [x]
 - [ ] Chrome DevTools panel
-- [ ] Schema validation adapters (Zod, Valibot)
+- [ ] Schema validation adapters (Zod
 - [ ] Field-level persistence (localStorage)
 - [ ] Visual timeline scrubber
 
