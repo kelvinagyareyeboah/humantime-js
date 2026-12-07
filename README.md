@@ -2,7 +2,7 @@ eyebo
 npm run dev    # star
 npm run t
 
-- 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyareyeboah/kayforms/issues). We can replay it exactly.
+- 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
 - 💡 **Have an idea?** Open a discussion before a PR so we can align first.
 - 📝 **Docs unclear?** Docs PRs are always welcome, no issue needed.
 - ⭐ **Just want to help?** Star the repo. It matters more than you'd think.
