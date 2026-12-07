@@ -2,8 +2,7 @@
 import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custo
 ## 
-Fra
-| Field
+F
 | 100 | **60** | 58 | 42 |
 | 500 | **60** | 52 | 28 |
 | 1,000+ | **60**
