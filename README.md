@@ -1,5 +1,4 @@
-eyebo
-npm run dev    # star
+ev    # star
 npm run t
 
 - 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
