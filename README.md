@@ -1,7 +1,7 @@
 
 th, pattern, match } from const
 <summary><b>
-| 500 | **60** 
+| 
 <sub>MacBook Pro M1 · Chr
 
 - [x] Core with fine-grained signals
