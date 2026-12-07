@@ -5,8 +5,7 @@ th, pattern, match } from const
 <sub>MacBook Pro M1 · Chrome 120 · avera.
 
 - [x] Core with fine-grained signals
-- [x] Adapters for React, Vue, So
-- [x] Ti
+- [x] Adapters for React, V
 - [x] Async validators
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod, Valibot)
