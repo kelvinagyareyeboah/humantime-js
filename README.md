@@ -6,7 +6,7 @@ rn, match } from const
 - [ ] Field-level persistence (
 - [ ] Visual 
 
-## 🤝 Contributing
+## 🤝 Contr
 
 Open source, and PRs are welcome.
 
