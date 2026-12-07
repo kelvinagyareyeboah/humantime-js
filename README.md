@@ -1,8 +1,7 @@
 
 th, pattern, match } from const
 <sum
-<sub>MacBook Pro - [x] Adapters 
-- [x]
+<sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod
 - [ ] Field-level persistence (localStorage)
