@@ -1,7 +1,7 @@
 rn, match } from const
 <sum
 <sub>MacBook Pro - [x] Ada
-- [ ] Chrome DevTools panel
+- [ ] Chrome DevT
 - [ ] Schema validati
 - [ ] Field-level persistence (
 - [ ] Visual 
