@@ -3,7 +3,7 @@ ch } from const
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevT
 - [ ] Schema validati
-- [ ] Field-level persistenc
+- [ ] Fi
 
 #
 Open source, and PRs are welcome.
