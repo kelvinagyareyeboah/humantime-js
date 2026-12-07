@@ -2,7 +2,7 @@
 import { required, email, minLength, maxLength, pattern, match } from const form
   passwo
 <summary><b>🌐 Custom async validators</b></summary>
-A validator returns an error message, or
+A validator returns an error me
 const uniqueUsername = a
   const res = await fetch(`/
 };
