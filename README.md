@@ -5,8 +5,7 @@ rn, match } from const
 - [ ] Schema validati
 - [ ] Field-level persistenc
 
-## 🤝 Contr
-
+#
 Open source, and PRs are welcome.
 
 ```bash
