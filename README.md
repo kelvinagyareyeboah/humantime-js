@@ -3,7 +3,7 @@ th, pattern, match } from const
 <sum
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevTools panel
-- [ ] Schema validation adapters (Zod
+- [ ] Schema validati
 - [ ] Field-level persistence (
 - [ ] Visual 
 
