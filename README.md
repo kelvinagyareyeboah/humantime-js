@@ -1,7 +1,7 @@
 
 import { required, email, minLength, maxLength, pattern, match } from const form
   passwo
-<summary><b>🌐 Custom async validators</b></summary>
+<summary><b>🌐 Custom async validator
 A
 const uniqueUse
   
