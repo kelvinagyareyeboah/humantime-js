@@ -1,5 +1,4 @@
-ch } from const
-<sum
+ch } f
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevT
       
