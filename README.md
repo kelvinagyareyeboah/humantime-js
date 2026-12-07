@@ -1,6 +1,4 @@
 
-- [ ] 
-
 ```bash
 git clone https://github.com/kelvinagyareyeboah/kayforms.git
 cd kayforms
