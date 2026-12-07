@@ -1,6 +1,5 @@
 
-```bash
-git clone https://github.com/kelvinagyareyeboah/kayforms.git
+``=https://github.com/kelvinagyareyeboah/kayforms.git
 cd kayforms
 npm install
 npm run dev    # start dev server
