@@ -3,7 +3,7 @@ import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custo
 ## 
 Fra
-| Fields | KayForms | React H
+| Fields | KayFor
 
 | 10 | **60**
 | 100 | **60** | 58 | 42 |
