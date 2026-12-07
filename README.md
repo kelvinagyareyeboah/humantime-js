@@ -1,9 +1,6 @@
 
 import { required, email, minLength, maxLength, pattern, match } from const
-<summary><b>🌐 Custom async val
-
-con
-```
+<summary><b>🌐 Custom 
 
 </details>
 
