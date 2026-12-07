@@ -2,7 +2,7 @@
 import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custom async val
 
-const form = cr
+con
 ```
 
 </details>
