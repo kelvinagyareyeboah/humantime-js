@@ -1,7 +1,6 @@
 
 th, pattern, match } from const
-<summary><b>
-| 
+<sum
 <sub>MacBook Pro - [x] Adapters 
 - [x]
 - [ ] Chrome DevTools panel
