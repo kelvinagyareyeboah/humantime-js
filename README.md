@@ -1,5 +1,4 @@
-eyeboayform
-npm install
+eyebo
 npm run dev    # star
 npm run t
 
