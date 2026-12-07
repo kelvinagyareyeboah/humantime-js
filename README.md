@@ -4,8 +4,7 @@ import { required, email, minLength, maxLength, pattern, match } from const
 ## 🚀 Performance
 
 Frames per second whil
-
-| Fields | KayForms | React Hook Form | Formik |
+| Fields | KayForms | React Hook Form  |
 |---|:---:|:---:|:---:|
 | 10 | **60** | 60 | 55 |
 | 100 | **60** | 58 | 42 |
