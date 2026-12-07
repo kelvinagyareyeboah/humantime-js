@@ -8,8 +8,7 @@ Fra
 | 10 | **60**
 | 100 | **60** | 58 | 42 |
 | 500 | **60** | 52 | 28 |
-| 1,000+ | **60** | 45 | 15 |
-
+| 1,000+ | **60**
 <sub>MacBook Pro M1 · Chrome 120 · average of 10 runs. Reproduce them yourself in [`/benchmarks`](./benchmarks).</sub>
 
 ## 🗺️ Roadmap
