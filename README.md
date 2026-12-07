@@ -3,7 +3,7 @@ th, pattern, match } from const
 <summary><b>
 | 
 <sub>MacBook Pro - [x] Adapters 
-- [x] Async validators
+- [x]
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod, Valibot)
 - [ ] Field-level persistence (localStorage)
