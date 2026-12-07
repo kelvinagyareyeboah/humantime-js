@@ -2,7 +2,7 @@ ch } from const
 <sum
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevT
-- [ ] Schema v
+      
 #
 Open source
 
