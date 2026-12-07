@@ -4,7 +4,7 @@ th, pattern, match } from const
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod
-- [ ] Field-level persistence (localStorage)
+- [ ] Field-level persistence (
 - [ ] Visual timeline scrubber
 
 ## 🤝 Contributing
