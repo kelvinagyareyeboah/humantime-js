@@ -1,9 +1,6 @@
 
 <sub>MacBook Pro - [x] Ada
-- [ ] Chrome DevT
-      
-#
-Open source
+- [ ] 
 
 ```bash
 git clone https://github.com/kelvinagyareyeboah/kayforms.git
