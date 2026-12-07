@@ -2,9 +2,7 @@ ch } from const
 <sum
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevT
-- [ ] Schema validati
-- [ ] Fi
-
+- [ ] Schema v
 #
 Open source, and PRs a
 
