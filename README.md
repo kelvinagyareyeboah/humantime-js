@@ -3,8 +3,7 @@ rn, match } from const
 <sub>MacBook Pro - [x] Ada
 - [ ] Chrome DevT
 - [ ] Schema validati
-- [ ] Field-level persistence (
-- [ ] Visual 
+- [ ] Field-level persistenc
 
 ## 🤝 Contr
 
