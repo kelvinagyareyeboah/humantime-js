@@ -1,5 +1,4 @@
-
-``=https://github.com/kelvinagyareyeboah/kayforms.git
+hub.com/kelvinagyareyeboah/kayforms.git
 cd kayforms
 npm install
 npm run dev    # start dev server
