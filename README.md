@@ -6,7 +6,7 @@ ch } from const
 - [ ] Fi
 
 #
-Open source, and PRs are welcome.
+Open source, and PRs a
 
 ```bash
 git clone https://github.com/kelvinagyareyeboah/kayforms.git
