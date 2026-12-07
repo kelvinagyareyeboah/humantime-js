@@ -5,7 +5,7 @@ th, pattern, match } from const
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod
 - [ ] Field-level persistence (
-- [ ] Visual timeline scrubber
+- [ ] Visual 
 
 ## 🤝 Contributing
 
