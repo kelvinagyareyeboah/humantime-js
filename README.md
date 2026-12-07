@@ -6,7 +6,7 @@ th, maxLength, pattern, match } from const
 
 - [x] Core with fine-grained signals
 - [x] Adapters for React, Vue, Solid, Svelte, Angular, and Vanilla
-- [x] Time travel debugging
+- [x] Ti
 - [x] Async validators
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod, Valibot)
