@@ -3,7 +3,7 @@ import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custo
 ## 🚀 Performance
 
-Frames per second while typing, by form size.
+Frames per second while typing, by fo
 
 | Fields | KayForms | React Hook Form | Formik |
 |---|:---:|:---:|:---:|
