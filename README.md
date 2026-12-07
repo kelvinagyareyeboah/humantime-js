@@ -1,8 +1,7 @@
 
 import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custo
-## 🚀 Performance
-
+## 
 Frames per second whil
 | Fields | KayForms | React Hook Form  |
 |---|:---:|:---:|:---:|
