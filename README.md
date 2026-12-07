@@ -3,9 +3,7 @@ import { required, email, minLength, maxLength, pattern, match } from const form
   passwo
 <summary><b>🌐 Custom async validator
 A
-const uniqueUse
-  
-};
+co
 
 const form = createForm({
   username: field('', [required(), uniqueUsername]),
