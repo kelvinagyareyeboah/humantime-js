@@ -4,7 +4,7 @@ th, maxLength, pattern, match } from const
 <sub>MacBook Pro M1 · Chrome 120 · avera.
 
 - [x] Core with fine-grained signals
-- [x] Adapters for React, Vue, Solid, Svelte, Angular, and Vanilla
+- [x] Adapters for React, Vue, Solid, Svelte, Angu
 - [x] Ti
 - [x] Async validators
 - [ ] Chrome DevTools panel
