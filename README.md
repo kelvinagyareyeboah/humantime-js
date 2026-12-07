@@ -3,7 +3,7 @@ import { required, email, minLength, maxLength, pattern, match } from const
 <summary><b>🌐 Custo
 ## 
 F
-| 100 | **60** |
+|
 | 500 | **60** | 52 | 28 |
 | 1,000+ | **60**
 <sub>MacBook Pro M1 · Chrome 120 · average of 10 runs. Reproduce them yourself in [`/benchmarks`](./benchmarks).</sub>
