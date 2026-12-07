@@ -1,7 +1,7 @@
 eyeboayforms.git
 cd kayforms
 npm install
-npm run dev    # start dev server
+npm run dev    # star
 npm run test   # run 
 ```
 
