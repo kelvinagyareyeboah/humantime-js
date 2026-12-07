@@ -4,7 +4,7 @@ git clone https://github.com/kelvinagyareyeboah/kayforms.git
 cd kayforms
 npm install
 npm run dev    # start dev server
-npm run test   # run the test suite
+npm run test   # run 
 ```
 
 - 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyareyeboah/kayforms/issues). We can replay it exactly.
