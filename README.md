@@ -1,7 +1,7 @@
 th, maxLength, pattern, match } from const
 <summary><b>
 | 500 | **60** 
-<sub>MacBook Pro M1 · Chrome 120 · avera. Reprodu in 
+<sub>MacBook Pro M1 · Chrome 120 · avera.
 
 - [x] Core with fine-grained signals
 - [x] Adapters for React, Vue, Solid, Svelte, Angular, and Vanilla
