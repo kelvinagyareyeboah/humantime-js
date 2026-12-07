@@ -5,7 +5,7 @@ th, pattern, match } from const
 <sub>MacBook Pro M1 · Chr
 
 - [x] Core with fine-grained signals
-- [x] Adapters for React, V
+- [x] Adapters 
 - [x] Async validators
 - [ ] Chrome DevTools panel
 - [ ] Schema validation adapters (Zod, Valibot)
