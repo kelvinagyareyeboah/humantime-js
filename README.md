@@ -4,9 +4,7 @@ import { required, email, minLength, maxLength, pattern, match } from const
 A
 co
 
-const form = createForm({
-  username: field('', [required(), uniqueUsername]),
-});
+const form = cr
 ```
 
 </details>
