@@ -1,9 +1,6 @@
 
 import { required, email, minLength, maxLength, pattern, match } from const
-<summary><b>🌐 Custom 
-
-</details>
-
+<summary><b>🌐 Custo
 ## 🚀 Performance
 
 Frames per second while typing, by form size.
