@@ -6,7 +6,6 @@ imeline JSON and [open an issue](https://github.com/kelvinagyissues). We can rep
 
 <div 
 **Built for developers tired of fighting their f
-
-If KayForms made your life easier, [give it a star](https://github.com/kelvinagyareyeboah/kayforms/stargazers) ⭐
+If KayForms made your life easier, [give it a star](https://github.com/kelvinagyareyeb) ⭐
 
 </div>
