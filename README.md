@@ -1,6 +1,6 @@
 imeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
 - 💡 **Have an i
-- 📝 **Docs unclear?** Docs PRs are always welcome
+- 📝 **Docs unclear?** Docs PRs are 
 - ⭐ **Just want to help?** Star the repo. It matters more than you'd
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah](https://github.com/kelvinagyareyeboah). Use it, modify it, ship it, and keep 
 <div 
