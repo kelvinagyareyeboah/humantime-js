@@ -1,4 +1,4 @@
-imeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
+SON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs PRs are 
 - ⭐ **Just want to help?** Star the repo. It matters more than you'd
