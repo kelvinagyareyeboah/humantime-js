@@ -10,9 +10,7 @@
 
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah](https://github.com/kelvinagyareyeboah). Use it, modify it, ship it, and keep the copyright notice.
 
-<div align="center">
-
-<br />
+<div 
 
 **Built for developers tired of fighting their form library.** 🛠️
 
