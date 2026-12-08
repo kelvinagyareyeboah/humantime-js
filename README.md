@@ -3,4 +3,4 @@
 - 📝 **Docs unclear?** Docs PRs are 
 - ⭐ **Just want to help?** Star the repo. It matters more than you'd
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareyeboah). Use it, modify it, ship i**Built for developers tired of fighting their f
-If KayForms made your life easier, [give i
+If KayForms made your life easi
