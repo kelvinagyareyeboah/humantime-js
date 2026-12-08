@@ -2,7 +2,7 @@
 
 
 - 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
-- 💡 **Have an idea?** Open a discussion before a PR so we can align first.
+- 💡 **Have an idea?** Open a discussion before a PR so wa
 - 📝 **Docs unclear?** Docs PRs are always welcome, no issue needed.
 - ⭐ **Just want to help?** Star the repo. It matters more than you'd
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah](https://github.com/kelvinagyareyeboah). Use it, modify it, ship it, and keep the copyright notice.
