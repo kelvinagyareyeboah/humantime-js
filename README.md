@@ -5,6 +5,6 @@ imeline JSON and [open an issue](https://github.com/kelvinagyissues). We can rep
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah](https://github.com/kelvinagyareyeboah). Use it, modify it, ship it, and keep 
 <div 
 **Built for developers tired of fighting their f
-If KayForms made your life easier, [give it a star](https://github.com/kelvinagyareyeb) ⭐
+If KayForms made your life easier, [give its://github.com/kelvinagyareyeb) ⭐
 
 </div>
