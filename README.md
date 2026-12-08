@@ -8,8 +8,7 @@
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah](https://github.com/kelvinagyareyeboah). Use it, modify it, ship it, and keep the copyright notice.
 
 <div 
-
-**Built for developers tired of fighting their form library.** 🛠️
+**Built for developers tired of fighting their f
 
 If KayForms made your life easier, [give it a star](https://github.com/kelvinagyareyeboah/kayforms/stargazers) ⭐
 
