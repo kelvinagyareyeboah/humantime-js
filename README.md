@@ -1,7 +1,5 @@
 
-
-
-- 🐛 **Found a bug?** Export your timeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
+** Export your timeline JSON and [open an issue](https://github.com/kelvinagyissues). We can replay it exactly.
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs PRs are always welcome
 - ⭐ **Just want to help?** Star the repo. It matters more than you'd
