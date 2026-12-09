@@ -1,6 +1,6 @@
  issue](https://github.com/kelvinagyissues). We can replay it exactly.
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs PRs are 
-- ⭐ **Just want to help?** Star the repo. It matters more t
+- ⭐ **Just want to help?** Star the repo. It ma
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareboah). Use it, modify it, ship i**Built for dhting their f
 If K
