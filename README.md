@@ -1,5 +1,5 @@
  issue](https://github.com/kelvinagyissues). We can replay it exacly.
-- 💡 **Have a
+- 💡 **Hav
 - 📝 **Docs unclear?*
 - ⭐ **
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hu
