@@ -2,4 +2,4 @@
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs 
 - ⭐ **Just want to h
-[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagy
+[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvina
