@@ -2,4 +2,4 @@
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs 
 - ⭐ **Just want to help?** St
-[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareboah). Use 
+[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareh). Use 
