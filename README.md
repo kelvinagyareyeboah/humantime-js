@@ -2,4 +2,4 @@
 - 💡 **Have an 
 - 📝 **Docs unclear?*
 - ⭐ **Ju
-[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.co
+[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.c
