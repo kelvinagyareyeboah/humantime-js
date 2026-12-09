@@ -2,5 +2,5 @@
 - 💡 **Have an i
 - 📝 **Docs unclear?*s
 
-- ⭐ **Just 
+- ⭐ **Ju
 [MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com
