@@ -2,4 +2,4 @@
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs PRs are 
 - ⭐ **Just want to help?** St
-[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareboah). Use it, modify it, ship i**B
+[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareboah). Use it, modify it, shi
