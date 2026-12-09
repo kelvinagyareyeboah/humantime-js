@@ -1,4 +1,4 @@
- issue](https://github.com/kelvinagyissues). We can replay it exacly.
+ issue](https://github.com/kelvinagyissues). We can replay it exacy.
 - 💡 **
 - 📝 **Docs unclear
 - ⭐ **
