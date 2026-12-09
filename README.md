@@ -2,4 +2,4 @@
 - 💡 **Have an i
 - 📝 **Docs unclear?** D
 - ⭐ **Just wa
-[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kel
+[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/ke
