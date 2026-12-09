@@ -2,4 +2,4 @@
 - 💡 **Have an i
 - 📝 **Docs unclear?** Docs PRs are 
 - ⭐ **Just want to help?** Star . It ma
-[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareboah). Use it, modify it, ship i**Built f
+[MIT](./LICENSE) © [Kelvin Agyare-Yeboah]hub.com/kelvinagyareboah). Use it, modify it, ship i**B
