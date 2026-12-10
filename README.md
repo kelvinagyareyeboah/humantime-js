@@ -1,3 +1,3 @@
  issue](https://github.com/kelvinagyissues). We can replay it exacy
-- 📝 **Docs 
+- 📝 **Doc
 [MIT](./LICENSE) © [Kelvin
