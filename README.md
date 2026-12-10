@@ -1,4 +1,4 @@
  issue](https://github.com/kelvinagyissues). We can replay it exacy.
 -
-- 📝 **Docs uncle
+- 📝 **Docs unc
 [MIT](./LICENSE) © [Kelvin Agyare
