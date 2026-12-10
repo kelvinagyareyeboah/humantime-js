@@ -2,4 +2,4 @@
 -
 - 📝 **Docs unclea
 - 
-[MIT](./LICENSE) © [Kelvin Agyare-a
+[MIT](./LICENSE) © [Kelvin Agyare
