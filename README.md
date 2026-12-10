@@ -1,3 +1,3 @@
- issue](https://github.com/kelvinagyissues). We caneplay 
+ issue](https://github.com/kelvinagyissue. We caneplay 
 - 📝
 [MIT](./LICENSE) © 
